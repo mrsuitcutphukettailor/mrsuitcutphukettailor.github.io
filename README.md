@@ -6,3 +6,4 @@ Address: 91 Rat Uthit Song Roi Pi Rd, Tambon Patong, Amphoe Kathu, Patong, Phuke
 Phone / WhatsApp: +66 99 125 0552
 Hours: every day, 9 am to 11 pm
 Website: https://mrsuitcutphukettailor.com
+Nearby: Bangla Road, Jungceylon and Patong Boxing Stadium, each about 10 to 12 minutes on foot (Google Maps walking directions from the shop's pin on Rat Uthit Song Roi Pi Rd, 19 December 2026).
